@@ -1,0 +1,22 @@
+.table {
+  margin-top: 20px;
+}
+
+.table-dark {
+  background-color: #20c3ec;
+}
+
+a {
+  text-decoration: none;
+  color: #0d6efd;
+  cursor: pointer;
+}
+
+.card {
+  margin-top: 20px;
+}
+
+.card-img-top {
+  width: 100%;
+  height: auto;
+}
